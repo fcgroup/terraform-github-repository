@@ -6,20 +6,20 @@ A Terraform module for provisioning a GitHub repository.
 ## Requirements
 
 | Name | Version |
-|------|---------|
+| ---- | ------- |
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 0.12.26 |
 | <a name="requirement_github"></a> [github](#requirement\_github) | ~> 6.5 |
 
 ## Providers
 
 | Name | Version |
-|------|---------|
+| ---- | ------- |
 | <a name="provider_github"></a> [github](#provider\_github) | ~> 6.5 |
 
 ## Modules
 
 | Name | Source | Version |
-|------|--------|---------|
+| ---- | ------ | ------- |
 | <a name="module_admin_teams"></a> [admin\_teams](#module\_admin\_teams) | ./modules/github-team-repository | n/a |
 | <a name="module_admin_users"></a> [admin\_users](#module\_admin\_users) | ./modules/github-repository-collaborator | n/a |
 | <a name="module_autolink_references"></a> [autolink\_references](#module\_autolink\_references) | ./modules/github-repository-autolink-reference | n/a |
@@ -32,7 +32,7 @@ A Terraform module for provisioning a GitHub repository.
 ## Resources
 
 | Name | Type |
-|------|------|
+| ---- | ---- |
 | [github_actions_repository_permissions.actions_permissions](https://registry.terraform.io/providers/integrations/github/latest/docs/resources/actions_repository_permissions) | resource |
 | [github_branch_default.default](https://registry.terraform.io/providers/integrations/github/latest/docs/resources/branch_default) | resource |
 | [github_issue_label.labels](https://registry.terraform.io/providers/integrations/github/latest/docs/resources/issue_label) | resource |
@@ -41,7 +41,7 @@ A Terraform module for provisioning a GitHub repository.
 ## Inputs
 
 | Name | Description | Type | Default | Required |
-|------|-------------|------|---------|:--------:|
+| ---- | ----------- | ---- | ------- | :------: |
 | <a name="input_description"></a> [description](#input\_description) | A description of the repository. | `string` | n/a | yes |
 | <a name="input_name"></a> [name](#input\_name) | The name of the repository. | `string` | n/a | yes |
 | <a name="input_admin_teams"></a> [admin\_teams](#input\_admin\_teams) | A set of team IDs allowed to administer this repository. | `set(string)` | `[]` | no |
@@ -115,7 +115,7 @@ A Terraform module for provisioning a GitHub repository.
 ## Outputs
 
 | Name | Description |
-|------|-------------|
+| ---- | ----------- |
 | <a name="output_full_name"></a> [full\_name](#output\_full\_name) | The full name of the repository in the form `org-name/repo-name`. |
 | <a name="output_git_clone_url"></a> [git\_clone\_url](#output\_git\_clone\_url) | The URL that can be provided to `git clone` to clone the repository anonymously via the git protocol. |
 | <a name="output_http_clone_url"></a> [http\_clone\_url](#output\_http\_clone\_url) | The URL that can be provided to `git clone` to clone the repository via HTTPS. |
