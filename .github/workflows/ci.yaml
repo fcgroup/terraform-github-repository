@@ -1,0 +1,14 @@
+name: Continuous Integration
+on:
+  push:
+    branches:
+      - '**'
+    tags-ignore:
+      - '**'
+jobs:
+  ci:
+    name: Validation
+    uses: fcgroup/actions/.github/workflows/validation.yaml@main
+    with:
+      runDefaultLinters: false
+      additionalHomebrewPackages: terragrunt tfenv tflint trivy terraform-docs

@@ -1,0 +1,15 @@
+{
+  "name": "@bdrk/terraform-github-repository",
+  "version": "0.0.0-development",
+  "private": true,
+  "description": "",
+  "repository": {
+    "type": "git",
+    "url": "git@github.com:fcgroup/terraform-github-repository.git"
+  },
+  "author": "Fritz Consulting Group, Inc.",
+  "license": "MIT",
+  "dependencies": {
+    "@bdrk/semantic-release-config": "^3.1.2"
+  }
+}

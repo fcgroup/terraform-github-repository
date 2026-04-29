@@ -1,0 +1,37 @@
+formatter: "markdown table"
+
+version: ">= 0.19.0"
+
+output:
+  file: README.md
+  mode: inject
+
+output-values:
+  enabled: false
+
+recursive:
+  enabled: true
+  path: modules
+  include-main: true
+
+sections:
+  hide: []
+
+settings:
+  anchor: true
+  color: true
+  default: true
+  description: true
+  escape: true
+  hide-empty: true
+  html: true
+  indent: 2
+  lockfile: false
+  read-comments: false
+  required: true
+  sensitive: true
+  type: true
+
+sort:
+  enabled: true
+  by: required

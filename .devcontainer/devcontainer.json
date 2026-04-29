@@ -1,0 +1,57 @@
+{
+  "name": "Terraform",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "editorconfig.editorconfig",
+        "esbenp.prettier-vscode",
+        "jeff-hykin.code-eol",
+        "shd101wyy.markdown-preview-enhanced"
+      ],
+      "settings": {
+        "[json]": { "editor.defaultFormatter": "vscode.json-language-features" },
+        "breadcrumbs.enabled": false,
+        "code-eol.crlfCharacterStyle": { "color": "#ff2000", "opacity": 1 },
+        "code-eol.newlineCharacterStyle": { "color": "#717171", "opacity": 0.3 },
+        "debug.internalConsoleOptions": "neverOpen",
+        "editor.detectIndentation": false,
+        "editor.fontWeight": "500",
+        "editor.minimap.enabled": false,
+        "editor.renderWhitespace": "all",
+        "editor.rulers": [{ "column": 120, "color": "#073642" }],
+        "editor.tabSize": 2,
+        "editor.wordWrap": "off",
+        "editor.codeActionsOnSaveTimeout": "1000ms",
+        "explorer.compactFolders": false,
+        "explorer.confirmDragAndDrop": false,
+        "files.associations": { "*.hcl": "terraform" },
+        "git.ignoreLimitWarning": true,
+        "search.useGlobalIgnoreFiles": true,
+        "search.useIgnoreFiles": true,
+        "terminal.integrated.profiles.linux": {
+          "bash": {
+            "path": "/bin/bash"
+          },
+          "zsh": {
+            "path": "/bin/zsh"
+          }
+        },
+        "terminal.integrated.defaultProfile.linux": "zsh",
+        "terraform.languageServer.enable": true,
+        "window.zoomLevel": 1,
+        "workbench.sideBar.location": "left"
+      }
+    }
+  },
+
+  "mounts": [
+    "source=/var/run/docker.sock,target=/var/run/docker.sock,type=bind",
+    "source=${localEnv:HOME}${localEnv:USERPROFILE}/.gitconfig,target=/home/vscode/.gitconfig,type=bind,consistency=cached"
+  ],
+
+  "remoteUser": "vscode"
+}

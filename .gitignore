@@ -1,0 +1,15 @@
+# Terraform
+.terraform
+.terraform.lock.hcl
+terraform.tfvars
+*.tfstate
+*.tfstate.backup
+provider.tf
+
+# Node
+node_modules/
+package-lock.json
+
+# macOS
+.history
+.DS_Store

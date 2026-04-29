@@ -1,0 +1,13 @@
+name: Continuous Deployment
+on:
+  workflow_run:
+    workflows: [Continuous Integration]
+    types: [completed]
+    branches: [main]
+jobs:
+  on-success:
+    name: Semantic Release
+    if: ${{ github.event.workflow_run.conclusion == 'success' }}
+    uses: fcgroup/actions/.github/workflows/semantic-release.yaml@main
+    secrets:
+      GIT_TOKEN_BASIC: ${{ secrets.GIT_TOKEN_BASIC }}
